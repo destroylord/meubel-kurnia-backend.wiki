@@ -2,15 +2,15 @@
 
 Dokumentasi api lengkap disini
 
-> [TOC]
->
-> 
+[TOC]
 
 ### Auth
 
 Authentication Login and Register
 
 #### Login
+
+---
 
 **Resource:**
 
@@ -38,6 +38,8 @@ Authentication Login and Register
 ```
 
 #### Register
+
+---
 
 **Resource:**
 
