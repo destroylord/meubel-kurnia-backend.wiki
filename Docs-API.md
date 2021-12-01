@@ -12,7 +12,7 @@ Authentication Login and Register
 
 **Resource:**
 
-url: ``http://localhost:8080/api/v1/auth/login.php``
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/login.php``
 
 **Params:**
 
@@ -40,7 +40,7 @@ url: ``http://localhost:8080/api/v1/auth/login.php``
 
 **Resource:**
 
-url: ``http://localhost:8080/api/v1/auth/regsiter.php``
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
 
 **Params:**
 
