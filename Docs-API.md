@@ -2,19 +2,17 @@
 
 Dokumentasi api lengkap disini
 
-[TOC]
-
-### Auth
+## Auth
 
 Authentication Login and Register
 
-#### Login
-
 ---
+
+### **LOGIN**
 
 **Resource:**
 
-``http://localhost:8080/api/v1/auth/login.php``
+url: ``http://localhost:8080/api/v1/auth/login.php``
 
 **Params:**
 
@@ -36,14 +34,13 @@ Authentication Login and Register
 
 }
 ```
-
-#### Register
-
 ---
+
+### **REGISTER**
 
 **Resource:**
 
-``http://localhost:8080/api/v1/auth/regsiter.php``
+url: ``http://localhost:8080/api/v1/auth/regsiter.php``
 
 **Params:**
 
