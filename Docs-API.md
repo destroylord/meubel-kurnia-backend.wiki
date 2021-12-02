@@ -14,6 +14,8 @@ Authentication Login and Register
 
 url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/login.php``
 
+**METHOD** : POST
+
 **Params:**
 
 | KEY      | Description |
@@ -41,6 +43,8 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/login.php``
 **Resource:**
 
 url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
+
+**METHOD** : POST
 
 **Params:**
 
