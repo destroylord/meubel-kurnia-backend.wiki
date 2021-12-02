@@ -1,4 +1,4 @@
-## API Mebel Kurnia Documentasi
+## API Mebel Kurnia Dokumentasi
 
 Dokumentasi api lengkap disini
 
