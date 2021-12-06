@@ -53,7 +53,6 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
 | username   | String      |
 | password   | String      |
 | handphone  | Number      |
-| created_at | Timestamp   |
 
 **Body**
 
