@@ -124,3 +124,57 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id=2``
         ]
 }
 ```
+
+## Checkout
+
+### **Get By Id**
+
+**Resource:**
+
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/store.php``
+
+**METHOD** : POST
+
+**Body**
+
+```json
+{
+    "status": 200,
+    "msg": "Successfuly checkout"
+}
+```
+### **Delete**
+
+**Resource:**
+
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/delete.php``
+
+**METHOD** : POST
+
+**Body**
+
+```json
+{
+    "status": 200,
+    "msg": "Successfuly Deleted"
+}
+```
+
+## Orders
+
+### **Add Order**
+
+**Resource:**
+
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/order/store.php``
+
+**METHOD** : POST
+
+**Body**
+
+```json
+{
+    "status": 200,
+    "msg": "Successfuly orders"
+}
+```
