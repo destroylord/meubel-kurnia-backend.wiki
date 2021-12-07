@@ -71,7 +71,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/show.php``
 
 **METHOD** : GET
 
@@ -96,3 +96,31 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
 }
 ```
 
+### **Get By Id**
+
+**Resource:**
+
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id=2``
+
+**METHOD** : GET
+
+**Body**
+
+```json
+{
+"status": 200,
+"msg": "Success",
+"data": [
+            {
+            "id": "2",
+            "name": "tapaieehe",
+            "images": "hello_world.PNG",
+            "price": "60.000",
+            "descriptions": "asik",
+            "id_category_furniture": "114",
+            "created_at": "2021-11-24 04:04:20",
+            "updated_at": "2021-11-24 04:07:13"
+            }
+        ]
+}
+```
