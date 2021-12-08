@@ -100,7 +100,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/show.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id=2``
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id={id}``
 
 **METHOD** : GET
 
@@ -147,7 +147,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/store.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/delete.php``
+url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/delete.php?id_checkout={id}``
 
 **METHOD** : POST
 
