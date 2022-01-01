@@ -12,7 +12,7 @@ Authentication Login and Register
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/login.php``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/auth/login.php``
 
 **METHOD** : POST
 
@@ -42,7 +42,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/login.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/auth/regsiter.php``
 
 **METHOD** : POST
 
@@ -71,7 +71,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/auth/regsiter.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/show.php``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/furniture/show.php``
 
 **METHOD** : GET
 
@@ -100,7 +100,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/show.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id={id}``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/furniture/showById.php?id={id}``
 
 **METHOD** : GET
 
@@ -131,7 +131,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/furniture/showById.php?id={id}``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/store.php``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/checkout/store.php``
 
 **METHOD** : POST
 
@@ -147,7 +147,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/store.php``
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/delete.php?id_checkout={id}``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/checkout/delete.php?id_checkout={id}``
 
 **METHOD** : POST
 
@@ -166,7 +166,7 @@ url: ``http://mebel-kurnia.evoindo.xyz/api/v1/checkout/delete.php?id_checkout={i
 
 **Resource:**
 
-url: ``http://mebel-kurnia.evoindo.xyz/api/v1/order/store.php``
+url: ``http://kurnia-mebel.pancakara.com/api/v1/order/store.php``
 
 **METHOD** : POST
 
