@@ -32,7 +32,10 @@ url: ``http://kurnia-mebel.pancakara.com/api/v1/auth/login.php``
 
   "msg": "Successfuly login!!",
 
-  "data": "abizal"
+ "data": {
+        "id": "5",
+        "username": "abizal"
+    }
 
 }
 ```
