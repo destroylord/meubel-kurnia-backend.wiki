@@ -171,6 +171,8 @@ url: ``http://kurnia-mebel.pancakara.com/api/v1/checkout/delete.php?id_checkout=
 
 url: ``http://kurnia-mebel.pancakara.com/api/v1/order/store.php``
 
+**METHOD** : POST
+
 **Params:**
 
 | Key          | Description |
@@ -182,7 +184,6 @@ url: ``http://kurnia-mebel.pancakara.com/api/v1/order/store.php``
 | price        | string      |
 | location     | string      |
 
-**METHOD** : POST
 
 **Body**
 
